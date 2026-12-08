@@ -190,7 +190,6 @@ body{padding-bottom:90px}
 .copy-small{width:24px;height:24px;border-radius:6px;background:#111;border:1px solid var(--line2);color:#888;font-size:10px;cursor:pointer;margin-left:auto}
 .copy-small:hover{color:var(--gold)}
 
-/* Refined JXE palette */
 .buy-banner,.notice{background:linear-gradient(135deg,rgba(24,57,73,.88),rgba(14,35,52,.9));border-color:rgba(56,217,197,.22);color:#c5d8e9}
 .bb-ic,.card-ic{background:rgba(56,217,197,.12)}
 .field input,.field select,.cost-line,.nav,.modal,.tx-row,.squad-bot,.avatar-menu{background-color:#0b1928;border-color:var(--line2);color:var(--text)}
@@ -688,6 +687,334 @@ button.dtl-btn.accent{background:rgba(226,192,109,.12)!important;border-color:rg
   *{transition-duration:.1s!important}
 }
 </style>
+
+<style id="matte-red-black-style">
+/* Matte Crimson Red & Obsidian Black Style Override */
+:root{
+    --bg:#090607;
+    --card:#140c0e;
+    --line:rgba(214,69,80,.18);
+    --line2:rgba(214,69,80,.30);
+    --gold:#b8323c;
+    --gold2:#d44853;
+    --green:#c94a54;
+    --green2:#8f242c;
+    --red:#e0525e;
+    --cyan:#c83d48;
+    --blue:#9e2832;
+    --violet:#8c232d;
+    --text:#f5ecec;
+    --dim:#b9a3a6;
+    --muted:#876e72;
+    --smoke:#090607;
+    --olive:#2b1115;
+    --bone:#d44853;
+    --floral:#f7eeee;
+}
+
+html, body, body[style], [style*="background"]{
+    background-image:none !important;
+}
+
+html, body {
+    background:
+        radial-gradient(ellipse 72% 46% at 14% 2%, rgba(158, 34, 45, .17), transparent 55%),
+        radial-gradient(ellipse 58% 42% at 88% 14%, rgba(122, 22, 31, .12), transparent 55%),
+        radial-gradient(ellipse 55% 45% at 50% 96%, rgba(92, 16, 22, .14), transparent 60%),
+        linear-gradient(155deg, #070506 0%, #0f090b 52%, #070506 100%) !important;
+    background-attachment: fixed !important;
+    color: var(--text) !important;
+    animation: none !important;
+}
+
+.topbar, .nav {
+    background: rgba(12, 8, 9, .86) !important;
+    border-color: rgba(214, 69, 80, .18) !important;
+    box-shadow: 0 12px 36px rgba(0, 0, 0, .55) !important;
+}
+
+.tb-logo, .tb-avatar, .squad-bot-ic {
+    background: linear-gradient(140deg, #4a1116, #8f222b 58%, #b8323c) !important;
+    color: #fff2f3 !important;
+    border: 1px solid rgba(212, 72, 83, .42) !important;
+    box-shadow: 0 8px 24px rgba(143, 34, 43, .28) !important;
+}
+
+.gc-avatar:not(:has(img)) {
+    background: linear-gradient(140deg, #4a1116, #8f222b 58%, #b8323c) !important;
+    color: #fff2f3 !important;
+    border: 1px solid rgba(212, 72, 83, .42) !important;
+}
+
+.tb-brand span, .tb-pill i, .bb-sub b, .card-ic, .bb-ic, .cost-line .r, .launch-footer .lf-cost, .ch-subid b, .ch-rstat .v.gold, .map-clan-box .id, .gcc-title i, .gcc-kpi .v.gold, .lm-row .v.gold, .lm-ey, .gc-subdot b, .gc-kpi-cell .v.gold, .dtl-kpi .v.gold, .jxe-pop-ey, .jxe-pop-ic {
+    color: #d44853 !important;
+}
+
+.tb-pill {
+    background: rgba(54, 15, 19, .45) !important;
+    border-color: rgba(214, 69, 80, .26) !important;
+    color: #f5ecec !important;
+}
+
+.tb-pill .dot {
+    background: #c9424d !important;
+    box-shadow: 0 0 8px rgba(201, 66, 77, .65) !important;
+}
+
+.pro-badge {
+    border-color: rgba(212, 72, 83, .42) !important;
+    background: linear-gradient(110deg, rgba(110, 22, 30, .55), rgba(45, 11, 15, .75), rgba(143, 34, 43, .35)) !important;
+    color: #ffe6e8 !important;
+    box-shadow: 0 0 16px rgba(184, 50, 60, .18), inset 0 1px rgba(255, 255, 255, .08) !important;
+}
+
+.pro-mark {
+    color: #e0525e !important;
+    text-shadow: 0 0 10px rgba(224, 82, 94, .5) !important;
+}
+
+.card, .card:not(.guild-card), .guild-card, .buy-banner, .notice-modal, .modal, .tx-row, .squad-bot, .avatar-menu, .premium-box, .clan-hero, .clan-map-wrap, .glory-chart-card, .squad-toolbar, .launch-modal-box, .jxe-pop-card, .map-clan-box, .map-grp-node, .gcc-kpi, .gcc-svg-box, .lm-info, .lm-steps-box, .dtl-kpi, .dtl-bot, .gc-bot-tile {
+    background: linear-gradient(155deg, rgba(32, 14, 18, .88), rgba(13, 8, 10, .96)) !important;
+    border-color: rgba(214, 69, 80, .20) !important;
+    box-shadow: 0 18px 44px rgba(0, 0, 0, .48), inset 0 1px 0 rgba(255, 225, 228, .05) !important;
+}
+
+.card:hover, .guild-card:hover, .buy-banner:hover, .clan-hero:hover, .map-grp-node:hover {
+    border-color: rgba(212, 72, 83, .42) !important;
+    box-shadow: 0 20px 48px rgba(0, 0, 0, .55), 0 0 24px rgba(184, 50, 60, .12) !important;
+}
+
+.card-ic, .bb-ic, .lm-ic, .jxe-pop-ic {
+    background: rgba(184, 50, 60, .16) !important;
+    border-color: rgba(212, 72, 83, .28) !important;
+    color: #e0525e !important;
+}
+
+.field input, .field select, .cost-line, .nav, .modal, .tx-row, .squad-bot, .avatar-menu, .gh-r .ref, .sq-search {
+    background-color: rgba(11, 7, 8, .82) !important;
+    border-color: rgba(214, 69, 80, .22) !important;
+    color: #f5ecec !important;
+}
+
+.field input:focus, .field select:focus, .sq-search:focus {
+    border-color: #c93b47 !important;
+    box-shadow: 0 0 0 3px rgba(201, 59, 71, .16) !important;
+    background-color: rgba(18, 10, 12, .92) !important;
+}
+
+.launch-steps {
+    background: linear-gradient(100deg, rgba(130, 26, 35, .18), rgba(40, 12, 16, .45), rgba(92, 16, 22, .2)) !important;
+    border-color: rgba(214, 69, 80, .22) !important;
+}
+
+.launch-step.current {
+    color: #fff2f3 !important;
+}
+
+.launch-step.current span {
+    background: linear-gradient(135deg, #9e2630, #c93b47) !important;
+    color: #fff5f6 !important;
+    border-color: rgba(224, 82, 94, .5) !important;
+    box-shadow: 0 0 16px rgba(201, 59, 71, .28) !important;
+}
+
+.step-line {
+    background: linear-gradient(90deg, rgba(201, 59, 71, .48), rgba(110, 22, 30, .25)) !important;
+}
+
+.launch-caption i, .launch-footer .lf-note i {
+    color: #d44853 !important;
+}
+
+.launch-footer .lf-cost {
+    background: rgba(184, 50, 60, .16) !important;
+    border-color: rgba(212, 72, 83, .32) !important;
+}
+
+button, input[type="button"], input[type="submit"] {
+    background: linear-gradient(135deg, rgba(130, 28, 37, .34), rgba(26, 11, 14, .88)) !important;
+    color: #f7ecee !important;
+    border: 1px solid rgba(214, 69, 80, .28) !important;
+    box-shadow: inset 0 1px 0 rgba(255, 220, 224, .08), 0 8px 22px rgba(0, 0, 0, .35) !important;
+}
+
+button:hover:not(:disabled), input[type="button"]:hover, input[type="submit"]:hover {
+    background: linear-gradient(135deg, rgba(168, 36, 47, .48), rgba(38, 14, 19, .94)) !important;
+    border-color: rgba(224, 82, 94, .52) !important;
+    box-shadow: inset 0 1px 0 rgba(255, 225, 228, .14), 0 10px 26px rgba(158, 34, 45, .22) !important;
+}
+
+.btn-gold, .lg-btn, .launch-btn, .btn-restart, .notice-btn, .btn.primary, .sq-chip.active, button.jxe-pop-btn.ok, button.gc-pill-btn.accent {
+    background: linear-gradient(135deg, #9e242e 0%, #73151d 100%) !important;
+    color: #fff3f4 !important;
+    border: 1px solid rgba(224, 82, 94, .55) !important;
+    box-shadow: 0 9px 26px rgba(138, 22, 31, .34), inset 0 1px 0 rgba(255, 215, 220, .2) !important;
+}
+
+.launch-btn:hover:not(:disabled), .btn-restart:hover:not(:disabled), .notice-btn:hover, button.jxe-pop-btn.ok:hover {
+    background: linear-gradient(135deg, #b82c38 0%, #871923 100%) !important;
+    box-shadow: 0 12px 32px rgba(168, 28, 40, .44) !important;
+}
+
+.launch-btn.insufficient {
+    background: linear-gradient(145deg, #241215, #140a0c) !important;
+    color: #8c7377 !important;
+    border-color: rgba(214, 69, 80, .16) !important;
+    box-shadow: none !important;
+}
+
+button.nav-btn {
+    background: transparent !important;
+    border-color: transparent !important;
+    box-shadow: none !important;
+    color: #9e868a !important;
+}
+
+button.nav-btn:hover {
+    color: #f5ecec !important;
+}
+
+button.nav-btn.active {
+    background: linear-gradient(110deg, rgba(168, 36, 47, .26), rgba(58, 15, 20, .55)) !important;
+    border-color: rgba(214, 69, 80, .36) !important;
+    color: #fff2f3 !important;
+    box-shadow: inset 0 1px rgba(255, 220, 224, .12), 0 0 20px rgba(184, 50, 60, .18) !important;
+    text-shadow: 0 0 12px rgba(224, 82, 94, .35) !important;
+}
+
+button.nav-btn.active i {
+    color: #e0525e !important;
+    filter: drop-shadow(0 0 8px rgba(224, 82, 94, .5)) !important;
+}
+
+.ch-pill {
+    background: linear-gradient(110deg, #9e242e, #6e141c) !important;
+    color: #fff3f4 !important;
+    border: 1px solid rgba(224, 82, 94, .45) !important;
+}
+
+.ch-avatar {
+    border-color: rgba(214, 69, 80, .48) !important;
+    background: #090506 !important;
+}
+
+.ch-avatar .lv {
+    background: rgba(12, 6, 8, .92) !important;
+    color: #e0525e !important;
+    border-color: rgba(214, 69, 80, .45) !important;
+}
+
+.gc-avatar {
+    background: #090506 !important;
+    border-color: rgba(214, 69, 80, .48) !important;
+    box-shadow: 0 0 20px rgba(168, 36, 47, .22) !important;
+}
+
+.gc-running {
+    background: rgba(184, 50, 60, .14) !important;
+    border-color: rgba(214, 69, 80, .36) !important;
+    color: #f07a84 !important;
+}
+
+.gc-running .d, .gc-feed-line i, .map-grp-node .st i, .gc-bot-top .dotpill i {
+    background: #d44853 !important;
+    box-shadow: 0 0 8px rgba(212, 72, 83, .6) !important;
+}
+
+.gc-strip, .gc-bot-tile, .dtl-bot, .dtl-kpi {
+    background: rgba(18, 9, 12, .72) !important;
+    border-color: rgba(214, 69, 80, .16) !important;
+}
+
+.gc-kpi-cell .v.cyan, .gc-bot-top .dotpill.match, .gc-bot-top .dotpill.ok, .map-grp-node .st, .ch-big-glory .sub, .gcc-kpi .v.up, .dtl-bot-st, .tx-ic.in, .tx-amt.in {
+    color: #e0525e !important;
+}
+
+.gc-bot-btm .bg, .dtl-kpi .v.green {
+    color: #d44853 !important;
+}
+
+.gc-thin-bar i, .lm-bar i, .premium-progress i {
+    background: linear-gradient(90deg, #6e141c, #b8323c, #e0525e) !important;
+}
+
+button.gc-pill-btn.emerald {
+    background: rgba(158, 36, 46, .16) !important;
+    border-color: rgba(214, 69, 80, .34) !important;
+    color: #f28891 !important;
+}
+
+button.gc-pill-btn.del-ic, .btn-delete, button.jxe-pop-btn.ok.danger {
+    background: linear-gradient(135deg, #7a1820, #470b10) !important;
+    border-color: rgba(224, 82, 94, .48) !important;
+    color: #ffd4d8 !important;
+}
+
+.map-dash-path {
+    stroke: rgba(212, 72, 83, .55) !important;
+}
+
+.toast {
+    background: rgba(20, 9, 12, .96) !important;
+    border-color: rgba(214, 69, 80, .38) !important;
+    color: #f7ecee !important;
+}
+
+.lm-st.active .lm-st-ic {
+    background: rgba(184, 50, 60, .18) !important;
+    border-color: #d44853 !important;
+    color: #e0525e !important;
+    box-shadow: 0 0 18px rgba(184, 50, 60, .28) !important;
+}
+
+.lm-st.active .lm-st-ic:after, .premium-orbit:before, .premium-orbit:after, .lm-spin-sm {
+    border-top-color: #e0525e !important;
+}
+
+.lm-st.done .lm-st-ic {
+    background: rgba(140, 28, 38, .22) !important;
+    border-color: rgba(212, 72, 83, .45) !important;
+    color: #f07a84 !important;
+}
+
+.lm-line.done {
+    background: rgba(212, 72, 83, .55) !important;
+}
+
+.notice-check {
+    background: #170a0d !important;
+    border-color: rgba(214, 69, 80, .55) !important;
+    color: #e0525e !important;
+}
+
+.gh-badge, .profile-tag {
+    background: rgba(184, 50, 60, .16) !important;
+    border-color: rgba(214, 69, 80, .3) !important;
+    color: #f28891 !important;
+}
+
+.empty-groups .box {
+    background: rgba(68, 17, 22, .35) !important;
+    border-color: rgba(214, 69, 80, .24) !important;
+    color: #d44853 !important;
+}
+
+::-webkit-scrollbar {
+    width: 6px;
+    height: 6px;
+}
+::-webkit-scrollbar-track {
+    background: #090607;
+}
+::-webkit-scrollbar-thumb {
+    background: #3d1217;
+    border-radius: 999px;
+}
+::-webkit-scrollbar-thumb:hover {
+    background: #7a1c24;
+}
+</style>
+
 </head>
 <body>
 
@@ -1323,17 +1650,17 @@ function renderGloryChartCard(cid, cInfo, groupGlorySum, matchesDoneSum, activeM
         <div class="gcc-bars">
             <div class="gcc-bar-row">
                 <span class="lbl">Was (Before)</span>
-                <div class="gcc-bar-track"><div class="gcc-bar-fill" style="width:${initPct}%;background:linear-gradient(90deg,#3d4135,#585d4d)"></div></div>
+                <div class="gcc-bar-track"><div class="gcc-bar-fill" style="width:${initPct}%;background:linear-gradient(90deg,#2b0d11,#4d161d)"></div></div>
                 <span class="num">${m.dispInit.toLocaleString()}</span>
             </div>
             <div class="gcc-bar-row">
                 <span class="lbl">${m.nowLabel}</span>
-                <div class="gcc-bar-track"><div class="gcc-bar-fill" style="width:${curPct}%;background:linear-gradient(90deg,#c89d3c,#e2c06d);box-shadow:0 0 10px rgba(226,192,109,.35)"></div></div>
+                <div class="gcc-bar-track"><div class="gcc-bar-fill" style="width:${curPct}%;background:linear-gradient(90deg,#7a1820,#c93b47);box-shadow:0 0 10px rgba(226,192,109,.35)"></div></div>
                 <span class="num gold" style="color:#fde047;font-weight:800">${m.dispCur.toLocaleString()}</span>
             </div>
             <div class="gcc-bar-row">
                 <span class="lbl">+Gained Up</span>
-                <div class="gcc-bar-track"><div class="gcc-bar-fill" style="width:${gainPct}%;background:linear-gradient(90deg,#059669,#10b981,#34d399);box-shadow:0 0 10px rgba(16,185,129,.35)"></div></div>
+                <div class="gcc-bar-track"><div class="gcc-bar-fill" style="width:${gainPct}%;background:linear-gradient(90deg,#5c1017,#9e242e,#d44853);box-shadow:0 0 10px rgba(16,185,129,.35)"></div></div>
                 <span class="num up" style="color:#34d399;font-weight:800">+${m.dispGain.toLocaleString()}</span>
             </div>
         </div>
@@ -1341,13 +1668,13 @@ function renderGloryChartCard(cid, cInfo, groupGlorySum, matchesDoneSum, activeM
             <svg viewBox="0 0 ${W} ${H}" preserveAspectRatio="none">
                 <defs>
                     <linearGradient id="${gradId}" x1="0" y1="0" x2="0" y2="1">
-                        <stop offset="0%" stop-color="#34d399" stop-opacity="0.32"/>
-                        <stop offset="100%" stop-color="#34d399" stop-opacity="0.01"/>
+                        <stop offset="0%" stop-color="#c93b47" stop-opacity="0.32"/>
+                        <stop offset="100%" stop-color="#c93b47" stop-opacity="0.01"/>
                     </linearGradient>
                 </defs>
                 <path d="${areaPath}" fill="url(#${gradId})"/>
-                <path d="${linePath}" fill="none" stroke="#34d399" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/>
-                <circle cx="${pts[pts.length-1][0]}" cy="${pts[pts.length-1][1]}" r="4" fill="#e2c06d"/>
+                <path d="${linePath}" fill="none" stroke="#d44853" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/>
+                <circle cx="${pts[pts.length-1][0]}" cy="${pts[pts.length-1][1]}" r="4" fill="#f07a84"/>
             </svg>
             <div style="display:flex;justify-content:space-between;font:700 9px JetBrains Mono,monospace;color:#6d7367;padding:2px 2px 3px">
                 <span>${esc(labels[0] || "Start")}</span>
