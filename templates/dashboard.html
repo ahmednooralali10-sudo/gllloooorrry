@@ -611,10 +611,10 @@ button.gc-pill-btn.emerald:hover{background:rgba(52,211,153,.2)!important;border
 button.gc-pill-btn.del-ic{padding:0!important;width:36px!important;color:#fca5a5!important;border-color:rgba(248,113,113,.25)!important;background:rgba(248,113,113,.08)!important}
 button.gc-pill-btn.del-ic:hover{background:rgba(248,113,113,.2)!important;border-color:rgba(248,113,113,.5)!important;color:#fecaca!important}
 /* Custom Frosted-Glass Web Confirm Popup */
-.jxe-pop-bg{position:fixed;inset:0;z-index:9500;display:none;align-items:center;justify-content:center;padding:18px;background:rgba(6,7,6,.68);-webkit-backdrop-filter:blur(14px);backdrop-filter:blur(14px)}
-.jxe-pop-bg.active{display:flex;animation:popFade .18s ease}
+.xxmahdi-pop-bg{position:fixed;inset:0;z-index:9500;display:none;align-items:center;justify-content:center;padding:18px;background:rgba(6,7,6,.68);-webkit-backdrop-filter:blur(14px);backdrop-filter:blur(14px)}
+.xxmahdi-pop-bg.active{display:flex;animation:popFade .18s ease}
 @keyframes popFade{from{opacity:0}to{opacity:1}}
-.jxe-pop-card{
+.xxmahdi-pop-card{
   width:min(390px,100%);padding:22px 20px 18px;border-radius:18px;position:relative;overflow:hidden;
   background:linear-gradient(155deg, rgba(36,38,32,.9), rgba(14,15,12,.96));
   -webkit-backdrop-filter:blur(28px) saturate(150%);backdrop-filter:blur(28px) saturate(150%);
@@ -622,22 +622,22 @@ button.gc-pill-btn.del-ic:hover{background:rgba(248,113,113,.2)!important;border
   box-shadow:0 32px 90px rgba(0,0,0,.68), inset 0 1px 0 rgba(255,255,255,.16);
   animation:popScale .22s cubic-bezier(.2,.9,.2,1);
 }
-.jxe-pop-card:before{content:"";position:absolute;left:18px;right:18px;top:0;height:1px;background:linear-gradient(90deg,transparent,rgba(226,192,109,.5),transparent)}
-.jxe-pop-card.danger:before{background:linear-gradient(90deg,transparent,rgba(248,113,113,.65),transparent)}
+.xxmahdi-pop-card:before{content:"";position:absolute;left:18px;right:18px;top:0;height:1px;background:linear-gradient(90deg,transparent,rgba(226,192,109,.5),transparent)}
+.xxmahdi-pop-card.danger:before{background:linear-gradient(90deg,transparent,rgba(248,113,113,.65),transparent)}
 @keyframes popScale{from{opacity:0;transform:scale(.94) translateY(10px)}to{opacity:1;transform:none}}
-.jxe-pop-head{display:flex;align-items:center;gap:12px;margin-bottom:10px}
-.jxe-pop-ic{width:40px;height:40px;border-radius:12px;display:grid;place-items:center;font-size:16px;flex-shrink:0;background:rgba(226,192,109,.14);border:1px solid rgba(226,192,109,.3);color:#ecd084}
-.jxe-pop-ic.danger{background:rgba(248,113,113,.14);border-color:rgba(248,113,113,.35);color:#f87171}
-.jxe-pop-ey{font-size:9.5px;font-weight:700;letter-spacing:.9px;text-transform:uppercase;color:#858b7f}
-.jxe-pop-tt{font-size:15.5px;font-weight:800;color:#fffbf4;margin-top:2px}
-.jxe-pop-meta{display:none;margin-bottom:10px;padding:6px 10px;border-radius:9px;background:rgba(255,255,255,.04);border:1px solid rgba(255,255,255,.08);font:600 10.5px JetBrains Mono,monospace;color:#d6d2c7}
-.jxe-pop-meta.show{display:flex;align-items:center;justify-content:space-between;gap:8px}
-.jxe-pop-msg{font-size:12.5px;line-height:1.55;color:#b8bdb2;margin-bottom:18px}
-.jxe-pop-acts{display:grid;grid-template-columns:1fr 1fr;gap:9px}
-button.jxe-pop-btn{height:39px!important;min-height:39px!important;border-radius:10px!important;font-size:12px!important;font-weight:750!important;cursor:pointer;display:inline-flex;align-items:center;justify-content:center;gap:6px;box-shadow:none!important}
-button.jxe-pop-btn.cancel{background:rgba(255,255,255,.06)!important;border:1px solid rgba(255,255,255,.12)!important;color:#d5d1c6!important}
-button.jxe-pop-btn.ok{background:linear-gradient(135deg,#ebd086,#cba040)!important;border:0!important;color:#14120b!important}
-button.jxe-pop-btn.ok.danger{background:linear-gradient(135deg,#ef4444,#b91c1c)!important;color:#fff!important}
+.xxmahdi-pop-head{display:flex;align-items:center;gap:12px;margin-bottom:10px}
+.xxmahdi-pop-ic{width:40px;height:40px;border-radius:12px;display:grid;place-items:center;font-size:16px;flex-shrink:0;background:rgba(226,192,109,.14);border:1px solid rgba(226,192,109,.3);color:#ecd084}
+.xxmahdi-pop-ic.danger{background:rgba(248,113,113,.14);border-color:rgba(248,113,113,.35);color:#f87171}
+.xxmahdi-pop-ey{font-size:9.5px;font-weight:700;letter-spacing:.9px;text-transform:uppercase;color:#858b7f}
+.xxmahdi-pop-tt{font-size:15.5px;font-weight:800;color:#fffbf4;margin-top:2px}
+.xxmahdi-pop-meta{display:none;margin-bottom:10px;padding:6px 10px;border-radius:9px;background:rgba(255,255,255,.04);border:1px solid rgba(255,255,255,.08);font:600 10.5px JetBrains Mono,monospace;color:#d6d2c7}
+.xxmahdi-pop-meta.show{display:flex;align-items:center;justify-content:space-between;gap:8px}
+.xxmahdi-pop-msg{font-size:12.5px;line-height:1.55;color:#b8bdb2;margin-bottom:18px}
+.xxmahdi-pop-acts{display:grid;grid-template-columns:1fr 1fr;gap:9px}
+button.xxmahdi-pop-btn{height:39px!important;min-height:39px!important;border-radius:10px!important;font-size:12px!important;font-weight:750!important;cursor:pointer;display:inline-flex;align-items:center;justify-content:center;gap:6px;box-shadow:none!important}
+button.xxmahdi-pop-btn.cancel{background:rgba(255,255,255,.06)!important;border:1px solid rgba(255,255,255,.12)!important;color:#d5d1c6!important}
+button.xxmahdi-pop-btn.ok{background:linear-gradient(135deg,#ebd086,#cba040)!important;border:0!important;color:#14120b!important}
+button.xxmahdi-pop-btn.ok.danger{background:linear-gradient(135deg,#ef4444,#b91c1c)!important;color:#fff!important}
 .dtl-kpis{display:grid;grid-template-columns:1fr 1fr;gap:8px;margin-bottom:10px}
 .dtl-kpi{padding:10px 12px;border-radius:11px;background:rgba(255,255,255,.035);border:1px solid rgba(255,255,255,.08)}
 .dtl-kpi .k{font-size:9px;font-weight:700;text-transform:uppercase;letter-spacing:.75px;color:#858b7f}
@@ -672,17 +672,17 @@ button.dtl-btn.accent{background:rgba(226,192,109,.12)!important;border-color:rg
 @media(max-width:768px){
   html,body{background-attachment:scroll!important;background-size:auto!important;animation:none!important;overscroll-behavior-y:contain}
   body{touch-action:pan-y;-webkit-overflow-scrolling:touch}
-  button,input[type="button"],input[type="submit"],.topbar,.nav,.card:not(.guild-card),.guild-card,.clan-hero,.clan-map-wrap,.glory-chart-card,.squad-toolbar,.buy-banner,.modal,.notice-modal,.launch-modal-box,.gc-bot-tile,.jxe-pop-card,.jxe-pop-bg,.modal-bg,.notice-modal-bg,.premium-load,.avatar-menu,.toast{
+  button,input[type="button"],input[type="submit"],.topbar,.nav,.card:not(.guild-card),.guild-card,.clan-hero,.clan-map-wrap,.glory-chart-card,.squad-toolbar,.buy-banner,.modal,.notice-modal,.launch-modal-box,.gc-bot-tile,.xxmahdi-pop-card,.xxmahdi-pop-bg,.modal-bg,.notice-modal-bg,.premium-load,.avatar-menu,.toast{
     -webkit-backdrop-filter:none!important;backdrop-filter:none!important;
   }
   .pro-badge,.pro-badge:after,.pro-mark,.map-dash-path,.gc-running .d,.tb-pill .dot,.lm-st.active .lm-st-ic:after{animation:none!important}
   .map-svg circle{display:none}
   .topbar,.nav{background:rgba(13,14,11,.96)!important}
-  .card:not(.guild-card),.guild-card,.clan-hero,.clan-map-wrap,.glory-chart-card,.modal,.jxe-pop-card,.buy-banner,.notice-modal,.launch-modal-box{
+  .card:not(.guild-card),.guild-card,.clan-hero,.clan-map-wrap,.glory-chart-card,.modal,.xxmahdi-pop-card,.buy-banner,.notice-modal,.launch-modal-box{
     background:linear-gradient(165deg,#171814,#0f100d)!important;
     box-shadow:0 4px 14px rgba(0,0,0,.32)!important;
   }
-  .jxe-pop-bg,.modal-bg,.notice-modal-bg,.premium-load{background:rgba(6,7,6,.86)!important}
+  .xxmahdi-pop-bg,.modal-bg,.notice-modal-bg,.premium-load{background:rgba(6,7,6,.86)!important}
   .guild-card,.card,.clan-hero,.clan-map-wrap,.glory-chart-card{contain:layout style}
   *{transition-duration:.1s!important}
 }
@@ -746,7 +746,7 @@ html, body {
     border: 1px solid rgba(212, 72, 83, .42) !important;
 }
 
-.tb-brand span, .tb-pill i, .bb-sub b, .card-ic, .bb-ic, .cost-line .r, .launch-footer .lf-cost, .ch-subid b, .ch-rstat .v.gold, .map-clan-box .id, .gcc-title i, .gcc-kpi .v.gold, .lm-row .v.gold, .lm-ey, .gc-subdot b, .gc-kpi-cell .v.gold, .dtl-kpi .v.gold, .jxe-pop-ey, .jxe-pop-ic {
+.tb-brand span, .tb-pill i, .bb-sub b, .card-ic, .bb-ic, .cost-line .r, .launch-footer .lf-cost, .ch-subid b, .ch-rstat .v.gold, .map-clan-box .id, .gcc-title i, .gcc-kpi .v.gold, .lm-row .v.gold, .lm-ey, .gc-subdot b, .gc-kpi-cell .v.gold, .dtl-kpi .v.gold, .xxmahdi-pop-ey, .xxmahdi-pop-ic {
     color: #d44853 !important;
 }
 
@@ -773,7 +773,7 @@ html, body {
     text-shadow: 0 0 10px rgba(224, 82, 94, .5) !important;
 }
 
-.card, .card:not(.guild-card), .guild-card, .buy-banner, .notice-modal, .modal, .tx-row, .squad-bot, .avatar-menu, .premium-box, .clan-hero, .clan-map-wrap, .glory-chart-card, .squad-toolbar, .launch-modal-box, .jxe-pop-card, .map-clan-box, .map-grp-node, .gcc-kpi, .gcc-svg-box, .lm-info, .lm-steps-box, .dtl-kpi, .dtl-bot, .gc-bot-tile {
+.card, .card:not(.guild-card), .guild-card, .buy-banner, .notice-modal, .modal, .tx-row, .squad-bot, .avatar-menu, .premium-box, .clan-hero, .clan-map-wrap, .glory-chart-card, .squad-toolbar, .launch-modal-box, .xxmahdi-pop-card, .map-clan-box, .map-grp-node, .gcc-kpi, .gcc-svg-box, .lm-info, .lm-steps-box, .dtl-kpi, .dtl-bot, .gc-bot-tile {
     background: linear-gradient(155deg, rgba(32, 14, 18, .88), rgba(13, 8, 10, .96)) !important;
     border-color: rgba(214, 69, 80, .20) !important;
     box-shadow: 0 18px 44px rgba(0, 0, 0, .48), inset 0 1px 0 rgba(255, 225, 228, .05) !important;
@@ -784,7 +784,7 @@ html, body {
     box-shadow: 0 20px 48px rgba(0, 0, 0, .55), 0 0 24px rgba(184, 50, 60, .12) !important;
 }
 
-.card-ic, .bb-ic, .lm-ic, .jxe-pop-ic {
+.card-ic, .bb-ic, .lm-ic, .xxmahdi-pop-ic {
     background: rgba(184, 50, 60, .16) !important;
     border-color: rgba(212, 72, 83, .28) !important;
     color: #e0525e !important;
@@ -844,14 +844,14 @@ button:hover:not(:disabled), input[type="button"]:hover, input[type="submit"]:ho
     box-shadow: inset 0 1px 0 rgba(255, 225, 228, .14), 0 10px 26px rgba(158, 34, 45, .22) !important;
 }
 
-.btn-gold, .lg-btn, .launch-btn, .btn-restart, .notice-btn, .btn.primary, .sq-chip.active, button.jxe-pop-btn.ok, button.gc-pill-btn.accent {
+.btn-gold, .lg-btn, .launch-btn, .btn-restart, .notice-btn, .btn.primary, .sq-chip.active, button.xxmahdi-pop-btn.ok, button.gc-pill-btn.accent {
     background: linear-gradient(135deg, #9e242e 0%, #73151d 100%) !important;
     color: #fff3f4 !important;
     border: 1px solid rgba(224, 82, 94, .55) !important;
     box-shadow: 0 9px 26px rgba(138, 22, 31, .34), inset 0 1px 0 rgba(255, 215, 220, .2) !important;
 }
 
-.launch-btn:hover:not(:disabled), .btn-restart:hover:not(:disabled), .notice-btn:hover, button.jxe-pop-btn.ok:hover {
+.launch-btn:hover:not(:disabled), .btn-restart:hover:not(:disabled), .notice-btn:hover, button.xxmahdi-pop-btn.ok:hover {
     background: linear-gradient(135deg, #b82c38 0%, #871923 100%) !important;
     box-shadow: 0 12px 32px rgba(168, 28, 40, .44) !important;
 }
@@ -944,7 +944,7 @@ button.gc-pill-btn.emerald {
     color: #f28891 !important;
 }
 
-button.gc-pill-btn.del-ic, .btn-delete, button.jxe-pop-btn.ok.danger {
+button.gc-pill-btn.del-ic, .btn-delete, button.xxmahdi-pop-btn.ok.danger {
     background: linear-gradient(135deg, #7a1820, #470b10) !important;
     border-color: rgba(224, 82, 94, .48) !important;
     color: #ffd4d8 !important;
@@ -1022,7 +1022,7 @@ button.gc-pill-btn.del-ic, .btn-delete, button.jxe-pop-btn.ok.danger {
 <div class="topbar">
     <div class="tb-left">
         <div class="tb-logo"><img src="../assets/guild-emblem.png?v=3" alt=""></div>
-        <div class="tb-brand">JXE<span> GLORY</span></div>
+        <div class="tb-brand">XxMAHDI<span> GLORY</span></div>
         <div class="tb-pill pro-badge" aria-label="PRO badge"><i class="fa-solid fa-crown pro-mark" aria-hidden="true"></i><span>PRO</span></div>
     </div>
     <div class="tb-right">
@@ -1129,7 +1129,7 @@ button.gc-pill-btn.del-ic, .btn-delete, button.jxe-pop-btn.ok.danger {
             <div class="card-head"><div class="card-ic"><i class="fa-solid fa-ticket"></i></div>
                 <div class="card-title">Redeem Coupon</div></div>
             <div class="field" style="margin-bottom:12px"><label>Coupon Code</label>
-                <input id="coupon-input" type="text" placeholder="JXE-XXXXXXXX" style="text-transform:uppercase"></div>
+                <input id="coupon-input" type="text" placeholder="XxMAHDI-XXXXXXXX" style="text-transform:uppercase"></div>
             <button class="launch-btn" onclick="redeemCoupon()" style="background:linear-gradient(90deg,#ca8a04,#eab308);color:#000">
                 <i class="fa-solid fa-check"></i> Redeem Code</button>
             <div id="redeem-msg" class="msg"></div>
@@ -1215,20 +1215,20 @@ button.gc-pill-btn.del-ic, .btn-delete, button.jxe-pop-btn.ok.danger {
     </div>
 </div>
 
-<div class="jxe-pop-bg" id="jxe-confirm-bg" role="dialog" aria-modal="true">
-    <div class="jxe-pop-card" id="jxe-pop-card">
-        <div class="jxe-pop-head">
-            <div class="jxe-pop-ic" id="jxe-pop-ic"><i class="fa-solid fa-triangle-exclamation"></i></div>
+<div class="xxmahdi-pop-bg" id="xxmahdi-confirm-bg" role="dialog" aria-modal="true">
+    <div class="xxmahdi-pop-card" id="xxmahdi-pop-card">
+        <div class="xxmahdi-pop-head">
+            <div class="xxmahdi-pop-ic" id="xxmahdi-pop-ic"><i class="fa-solid fa-triangle-exclamation"></i></div>
             <div>
-                <div class="jxe-pop-ey" id="jxe-pop-ey">Confirm Action</div>
-                <div class="jxe-pop-tt" id="jxe-pop-tt">Are you sure?</div>
+                <div class="xxmahdi-pop-ey" id="xxmahdi-pop-ey">Confirm Action</div>
+                <div class="xxmahdi-pop-tt" id="xxmahdi-pop-tt">Are you sure?</div>
             </div>
         </div>
-        <div class="jxe-pop-meta" id="jxe-pop-meta"></div>
-        <div class="jxe-pop-msg" id="jxe-pop-msg"></div>
-        <div class="jxe-pop-acts">
-            <button type="button" class="jxe-pop-btn cancel" id="jxe-pop-cancel">Cancel</button>
-            <button type="button" class="jxe-pop-btn ok" id="jxe-pop-ok">Confirm</button>
+        <div class="xxmahdi-pop-meta" id="xxmahdi-pop-meta"></div>
+        <div class="xxmahdi-pop-msg" id="xxmahdi-pop-msg"></div>
+        <div class="xxmahdi-pop-acts">
+            <button type="button" class="xxmahdi-pop-btn cancel" id="xxmahdi-pop-cancel">Cancel</button>
+            <button type="button" class="xxmahdi-pop-btn ok" id="xxmahdi-pop-ok">Confirm</button>
         </div>
     </div>
 </div>
@@ -1695,7 +1695,7 @@ function renderClanBundleParts(cid, clanTeams, accs, logs, statsData){
     const clanName = cInfo.clan_name || first.clan_name || ("Guild " + cid);
     const region = String(cInfo.region || first.region || "BD").toUpperCase();
     const lv = Number(cInfo.level || 1);
-    const slogan = cInfo.slogan || "JXE Automated Glory Squad";
+    const slogan = cInfo.slogan || "XxMAHDI Automated Glory Squad";
     const membersNum = Number(cInfo.member_count || 0);
     const capacity = Number(cInfo.capacity || 55);
     const captainUid = cInfo.captain_uid ? String(cInfo.captain_uid) : "—";
@@ -2045,41 +2045,41 @@ async function resetClanBaseline(clanId, region){
     }catch(e){ toast("Network error", "error"); }
 }
 
-let _jxeConfirmResolve = null;
+let _xxmahdiConfirmResolve = null;
 function _closeUiConfirm(val){
-    const bg = document.getElementById("jxe-confirm-bg");
+    const bg = document.getElementById("xxmahdi-confirm-bg");
     if(bg) bg.classList.remove("active");
-    if(_jxeConfirmResolve){ const fn = _jxeConfirmResolve; _jxeConfirmResolve = null; fn(Boolean(val)); }
+    if(_xxmahdiConfirmResolve){ const fn = _xxmahdiConfirmResolve; _xxmahdiConfirmResolve = null; fn(Boolean(val)); }
 }
 function uiConfirm(opts){
     const o = typeof opts === "string" ? { message: opts } : (opts || {});
-    const bg = document.getElementById("jxe-confirm-bg");
+    const bg = document.getElementById("xxmahdi-confirm-bg");
     if(!bg) return Promise.resolve(false);
-    document.getElementById("jxe-pop-ey").innerText = o.eyebrow || "Confirm Action";
-    document.getElementById("jxe-pop-tt").innerText = o.title || "Are you sure?";
-    document.getElementById("jxe-pop-msg").innerText = o.message || "";
-    const card = document.getElementById("jxe-pop-card");
-    const metaEl = document.getElementById("jxe-pop-meta");
-    const ic = document.getElementById("jxe-pop-ic");
-    const okBtn = document.getElementById("jxe-pop-ok");
-    const cancelBtn = document.getElementById("jxe-pop-cancel");
-    if(card) card.className = "jxe-pop-card" + (o.danger ? " danger" : "");
+    document.getElementById("xxmahdi-pop-ey").innerText = o.eyebrow || "Confirm Action";
+    document.getElementById("xxmahdi-pop-tt").innerText = o.title || "Are you sure?";
+    document.getElementById("xxmahdi-pop-msg").innerText = o.message || "";
+    const card = document.getElementById("xxmahdi-pop-card");
+    const metaEl = document.getElementById("xxmahdi-pop-meta");
+    const ic = document.getElementById("xxmahdi-pop-ic");
+    const okBtn = document.getElementById("xxmahdi-pop-ok");
+    const cancelBtn = document.getElementById("xxmahdi-pop-cancel");
+    if(card) card.className = "xxmahdi-pop-card" + (o.danger ? " danger" : "");
     if(metaEl){
         if(o.meta){ metaEl.innerHTML = `<span>${esc(o.meta)}</span><span>${esc(o.metaRight || "")}</span>`; metaEl.classList.add("show"); }
         else { metaEl.innerHTML = ""; metaEl.classList.remove("show"); }
     }
-    ic.className = "jxe-pop-ic" + (o.danger ? " danger" : "");
+    ic.className = "xxmahdi-pop-ic" + (o.danger ? " danger" : "");
     ic.innerHTML = `<i class="fa-solid ${o.icon || (o.danger ? "fa-trash-can" : "fa-rotate")}"></i>`;
-    okBtn.className = "jxe-pop-btn ok" + (o.danger ? " danger" : "");
+    okBtn.className = "xxmahdi-pop-btn ok" + (o.danger ? " danger" : "");
     okBtn.innerText = o.confirmText || "Confirm";
     cancelBtn.innerText = o.cancelText || "Cancel";
     bg.classList.add("active");
-    return new Promise(res => { _jxeConfirmResolve = res; });
+    return new Promise(res => { _xxmahdiConfirmResolve = res; });
 }
 (function(){
-    const bg = document.getElementById("jxe-confirm-bg");
-    const okBtn = document.getElementById("jxe-pop-ok");
-    const cancelBtn = document.getElementById("jxe-pop-cancel");
+    const bg = document.getElementById("xxmahdi-confirm-bg");
+    const okBtn = document.getElementById("xxmahdi-pop-ok");
+    const cancelBtn = document.getElementById("xxmahdi-pop-cancel");
     if(okBtn) okBtn.onclick = () => _closeUiConfirm(true);
     if(cancelBtn) cancelBtn.onclick = () => _closeUiConfirm(false);
     if(bg) bg.addEventListener("click", e => { if(e.target === bg) _closeUiConfirm(false); });
@@ -2278,7 +2278,7 @@ async function copySquadValue(button){
 
 function downloadSquadInfo(){
     if(!currentSquadExport||!currentSquadExport.bots.length){toast("No squad data to download","error");return;}
-    const lines=["JXE GLORY — SQUAD INFO","Guild ID: "+currentSquadExport.clanId,"",...currentSquadExport.bots.flatMap((bot,index)=>[
+    const lines=["XxMAHDI GLORY — SQUAD INFO","Guild ID: "+currentSquadExport.clanId,"",...currentSquadExport.bots.flatMap((bot,index)=>[
         "BOT "+(index+1),
         "Name: "+bot.nickname,
         "Level: "+bot.level,
@@ -2292,7 +2292,7 @@ function downloadSquadInfo(){
     const blob=new Blob([String.fromCharCode(65279)+lines.join(String.fromCharCode(13,10))],{type:"text/plain;charset=utf-8"});
     const url=URL.createObjectURL(blob),link=document.createElement("a");
     const safeId=currentSquadExport.clanId.replace(/[^a-z0-9_-]/gi,"_");
-    link.href=url;link.download="JXE-GLORY-Squad-"+(safeId||"info")+".txt";link.style.display="none";
+    link.href=url;link.download="XxMAHDI-GLORY-Squad-"+(safeId||"info")+".txt";link.style.display="none";
     document.body.appendChild(link);link.click();link.remove();setTimeout(()=>URL.revokeObjectURL(url),1200);
     toast("Squad info file downloaded","success");
 }
@@ -2345,234 +2345,204 @@ async function launchGroup(){
     launchButton.dataset.loading = "true";
     launchButton.disabled = true;
     launchButton.querySelector("i").className = "fa-solid fa-spinner";
-    document.getElementById("launch-text").innerText = "Starting…";
+    document.getElementById("launch-text").innerText = "Launching...";
 
     document.getElementById("lm-region").innerText = region;
     document.getElementById("lm-clan").innerText = clan;
     document.getElementById("lm-cost").innerText = count + " credit" + (count > 1 ? "s" : "");
-    document.getElementById("lm-foot-btn").innerText = "Launching...";
-    _renderLaunchProgress({step: 1, done: 0, total: count, stage_text: `Connecting to ${region} guest server...`}, count);
+    _renderLaunchProgress({step: 1, total: count, done: 0, stage_text: "Live · connecting guest generator…"}, count);
 
-    const premiumLoad = document.getElementById("premium-load");
-    premiumLoad.classList.add("active");
-    premiumLoad.setAttribute("aria-hidden", "false");
-
+    const pl = document.getElementById("premium-load");
+    pl.classList.add("active");
+    pl.setAttribute("aria-hidden", "false");
     _launchStartedAt = Date.now();
+    document.getElementById("lm-elapsed").innerText = "0:00";
     if(_launchTimerInt) clearInterval(_launchTimerInt);
-    _launchTimerInt = setInterval(()=>{
+    _launchTimerInt = setInterval(() => {
         const sec = Math.max(0, Math.floor((Date.now() - _launchStartedAt) / 1000));
-        const m = Math.floor(sec / 60), s = String(sec % 60).padStart(2, "0");
-        const el = document.getElementById("lm-elapsed");
-        if(el) el.innerText = `${m}:${s}`;
+        document.getElementById("lm-elapsed").innerText = `${Math.floor(sec/60)}:${String(sec%60).padStart(2,"0")}`;
     }, 500);
 
+    if(_launchPollInt) clearInterval(_launchPollInt);
+    _launchPollInt = setInterval(async () => {
+        try{
+            const pr = await fetch("/api/launch/progress?clan_id=" + encodeURIComponent(clan) + "&region=" + encodeURIComponent(region));
+            const pd = await pr.json();
+            if(pd && pd.ok && pd.progress){
+                _renderLaunchProgress(pd.progress, count);
+            }
+        }catch(e){}
+    }, 650);
+
     try{
-        const r = await fetch("/api/user/start_guild", {
-            method:"POST", headers:{"Content-Type":"application/json"},
-            body: JSON.stringify({guild_id: clan, count, region})
+        const r = await fetch("/api/user/launch", {
+            method:"POST",
+            headers:{"Content-Type":"application/json"},
+            body: JSON.stringify({clan_id: clan, count, region})
         });
         const d = await r.json();
-        if(!d.ok){
-            toast(d.error || "Failed", "error");
-            closeLaunchModal();
-            return;
-        }
-        toast("Guild launching...", "success");
-        me.credits = d.credits_left;
-        document.getElementById("credits-value").innerText = d.credits_left;
-        await loadMe();
-
-        let finished = false;
-        const pollOnce = async () => {
-            if(finished) return;
-            try{
-                const pr = await fetch("/api/progress");
-                const pd = await pr.json();
-                _renderLaunchProgress(pd.create_meta || {}, count);
-                if(!pd.creating && (Date.now() - _launchStartedAt) > 1200){
-                    finished = true;
-                    document.getElementById("lm-s1").className = "lm-st done";
-                    document.getElementById("lm-s2").className = "lm-st done";
-                    document.getElementById("lm-s3").className = "lm-st done";
-                    document.getElementById("lm-l2").className = "lm-line done";
-                    document.getElementById("lm-bar-fill").style.width = "100%";
-                    document.getElementById("lm-foot-btn").innerText = "Group Ready ✓";
-                    loadBots();
-                    setTimeout(closeLaunchModal, 1100);
-                }
-            }catch(_){}
-        };
-        if(_launchPollInt) clearInterval(_launchPollInt);
-        _launchPollInt = setInterval(pollOnce, 650);
-        pollOnce();
-    }catch(e){
-        toast("Network error", "error");
         closeLaunchModal();
+        if(!d.ok){
+            toast(d.error || "Launch failed", "error");
+        } else {
+            toast("Launched " + d.count + " bots! (" + d.credits_left + " credits left)", "success");
+            document.getElementById("g-clan").value = "";
+            await loadMe();
+            await loadBots();
+        }
+    }catch(e){
+        closeLaunchModal();
+        toast("Network error", "error");
     }
 }
 
-// Redeem
 async function redeemCoupon(){
     const code = document.getElementById("coupon-input").value.trim().toUpperCase();
     const msg = document.getElementById("redeem-msg");
     msg.className = "msg";
-    if(!code){ toast("Enter code", "error"); return; }
+    if(!code){ msg.innerText = "Enter coupon code"; msg.classList.add("err"); return; }
     try{
-        const r = await fetch("/api/user/redeem", {method:"POST", headers:{"Content-Type":"application/json"}, body: JSON.stringify({code})});
+        const r = await fetch("/api/user/redeem", {
+            method:"POST", headers:{"Content-Type":"application/json"},
+            body: JSON.stringify({code})
+        });
         const d = await r.json();
-        if(d.ok){
-            msg.className = "msg ok";
-            msg.innerText = "✅ +" + d.credits_added + " credits. Balance: " + d.new_balance;
-            me.credits = d.new_balance;
-            document.getElementById("credits-value").innerText = d.new_balance;
-            document.getElementById("acc-credits").innerText = d.new_balance;
+        if(!d.ok){ msg.innerText = d.error || "Invalid code"; msg.classList.add("err"); }
+        else {
+            msg.innerText = "Added " + d.added + " credits! New balance: " + d.credits;
+            msg.classList.add("ok");
             document.getElementById("coupon-input").value = "";
-            updateLaunchButton();
-            toast("Redeemed!", "success");
-        } else {
-            msg.className = "msg err";
-            msg.innerText = "❌ " + (d.error || "Invalid");
+            await loadMe();
         }
-    }catch(e){ toast("Network error", "error"); }
+    }catch(e){ msg.innerText = "Network error"; msg.classList.add("err"); }
 }
 
-// History
 async function loadHistory(){
     try{
         const r = await fetch("/api/user/history");
         const d = await r.json();
         const box = document.getElementById("history-list");
-        if(!d.ok || !d.history || d.history.length === 0){
-            box.innerHTML = '<div class="empty-groups"><div class="box"><i class="fa-solid fa-clock-rotate-left"></i></div><div class="t1">No history yet</div><div class="t2">Your launched guilds appear here</div></div>';
+        if(!d.ok || !d.items || d.items.length === 0){
+            box.innerHTML = '<div class="empty-groups"><div class="box"><i class="fa-solid fa-clock-rotate-left"></i></div><div class="t1">No history yet</div></div>';
             return;
         }
-        box.innerHTML = d.history.map(h => {
-            const ts = h.at ? new Date(h.at*1000).toLocaleString() : "—";
+        box.innerHTML = d.items.map(it => {
+            const isIn = it.credits > 0;
+            const dt = new Date((it.ts||0)*1000).toLocaleString();
             return `<div class="tx-row">
-                <div class="tx-ic out"><i class="fa-solid fa-users"></i></div>
+                <div class="tx-ic ${isIn?'in':'out'}"><i class="fa-solid ${isIn?'fa-plus':'fa-bolt'}"></i></div>
                 <div class="tx-info">
-                    <div class="tx-title">${esc(h.guild_name || "Guild " + h.guild_id)}</div>
-                    <div class="tx-time">${esc(h.region||"BD")} • ${ts}</div>
+                    <div class="tx-title">${esc(it.kind)} • Guild ${esc(it.clan_id || "")} ${it.region ? "("+esc(it.region)+")" : ""}</div>
+                    <div class="tx-time">${esc(dt)}</div>
                 </div>
-                <div class="tx-amt out">${h.count} bots</div>
+                <div class="tx-amt ${isIn?'in':'out'}">${isIn?'+':''}${it.credits}</div>
             </div>`;
         }).join("");
     }catch(e){}
 }
 
-// Password
 async function changePassword(){
-    const o = document.getElementById("pw-old").value;
-    const n = document.getElementById("pw-new").value;
-    const c = document.getElementById("pw-confirm").value;
+    const oldPw = document.getElementById("pw-old").value;
+    const newPw = document.getElementById("pw-new").value;
+    const conf = document.getElementById("pw-confirm").value;
     const msg = document.getElementById("pw-msg");
     msg.className = "msg";
-    if(!o || !n || !c){ toast("Fill all fields", "error"); return; }
-    if(n !== c){ msg.className = "msg err"; msg.innerText = "❌ Passwords don't match"; return; }
-    if(n.length < 4){ msg.className = "msg err"; msg.innerText = "❌ New password ≥4 chars"; return; }
+    if(!oldPw || !newPw){ msg.innerText = "Fill all fields"; msg.classList.add("err"); return; }
+    if(newPw.length < 4){ msg.innerText = "New password must be ≥4 chars"; msg.classList.add("err"); return; }
+    if(newPw !== conf){ msg.innerText = "Passwords do not match"; msg.classList.add("err"); return; }
     try{
-        const r = await fetch("/api/user/change_password", {method:"POST", headers:{"Content-Type":"application/json"}, body: JSON.stringify({old_password:o, new_password:n})});
+        const r = await fetch("/api/auth/change-password", {
+            method:"POST", headers:{"Content-Type":"application/json"},
+            body: JSON.stringify({old_password: oldPw, new_password: newPw})
+        });
         const d = await r.json();
-        if(d.ok){
-            msg.className = "msg ok";
-            msg.innerText = "✅ Password updated!";
+        if(!d.ok){ msg.innerText = d.error || "Failed"; msg.classList.add("err"); }
+        else {
+            msg.innerText = "Password updated!"; msg.classList.add("ok");
             document.getElementById("pw-old").value = "";
             document.getElementById("pw-new").value = "";
             document.getElementById("pw-confirm").value = "";
-            toast("Password updated", "success");
-        } else {
-            msg.className = "msg err";
-            msg.innerText = "❌ " + (d.error || "Failed");
         }
-    }catch(e){ toast("Network error", "error"); }
+    }catch(e){ msg.innerText = "Network error"; msg.classList.add("err"); }
 }
 
-// Avatar menu
+function openBuyCredits(){
+    window.open("https://t.me/s7l_71", "_blank");
+}
+
 function toggleAvatarMenu(){
     document.getElementById("avatar-menu").classList.toggle("active");
 }
 function closeAvatarMenu(){
     document.getElementById("avatar-menu").classList.remove("active");
 }
-document.addEventListener("click", e => {
+document.addEventListener("click", (e)=>{
     const m = document.getElementById("avatar-menu");
-    if(!m) return;
-    if(!e.target.closest("#avatar-menu") && !e.target.closest("#tb-avatar")){
-        m.classList.remove("active");
-    }
+    const b = document.getElementById("tb-avatar");
+    if(m && b && !m.contains(e.target) && !b.contains(e.target)) m.classList.remove("active");
 });
-
-// Buy Credits → Telegram
-function openBuyCredits(){
-    window.open("https://t.me/Itz_Jahid_X", "_blank");
-}
-
-// Notice system
-function contactTelegram(){
-    window.open("https://t.me/Itz_Jahid_X", "_blank");
-    closeNotice();
-}
-function closeNotice(){
-    const t = document.getElementById("notice-title").innerText;
-    dismissedNotices.add(t);
-    try{ localStorage.setItem("shappno_notices", JSON.stringify([...dismissedNotices])); }catch(e){}
-    document.getElementById("notice-bg").classList.remove("active");
-}
-async function checkNotices(){
-    try{
-        const stored = localStorage.getItem("shappno_notices");
-        if(stored){ dismissedNotices = new Set(JSON.parse(stored)); }
-    }catch(e){}
-    try{
-        const r = await fetch("/api/notices");
-        const d = await r.json();
-        if(!d.ok || !d.notices || d.notices.length === 0) return;
-        const n = d.notices.find(x => !dismissedNotices.has(x.title));
-        if(!n) return;
-        document.getElementById("notice-title").innerText = n.title;
-        document.getElementById("notice-msg").innerText = n.message;
-        document.getElementById("notice-bg").classList.add("active");
-    }catch(e){}
-}
-
-function manualRefresh(){ loadBots(); loadMe(); toast("Refreshed", "info"); }
 
 async function logout(){
     await fetch("/api/auth/logout", {method:"POST"});
     location.href = "/";
 }
 
+function manualRefresh(){
+    loadBots();
+    toast("Refreshed", "info");
+}
+
+function updateClock(){
+    if(!lastBotFetch) return;
+    const s = Math.floor((Date.now() - lastBotFetch)/1000);
+    document.getElementById("last-updated").innerText = s + "s ago";
+}
+
+// Per-user notice polling
+async function checkNotice(){
+    try{
+        const r = await fetch("/api/user/notice");
+        const d = await r.json();
+        const bg = document.getElementById("notice-bg");
+        if(d.ok && d.notice && d.notice.active && d.notice.message){
+            const key = (d.notice.updated_at || "") + ":" + d.notice.message;
+            if(dismissedNotices.has(key)){ bg.classList.remove("active"); return; }
+            document.getElementById("notice-title").innerText = d.notice.title || "Important Update";
+            document.getElementById("notice-msg").innerText = d.notice.message;
+            bg.classList.add("active");
+        } else {
+            bg.classList.remove("active");
+        }
+    }catch(e){}
+}
+
+async function closeNotice(){
+    try{
+        const r = await fetch("/api/user/notice");
+        const d = await r.json();
+        if(d.ok && d.notice && d.notice.message){
+            dismissedNotices.add((d.notice.updated_at || "") + ":" + d.notice.message);
+        }
+    }catch(e){}
+    document.getElementById("notice-bg").classList.remove("active");
+}
+
+function contactTelegram(){
+    closeNotice();
+    window.open("https://t.me/s7l_71", "_blank");
+}
+
 document.getElementById("g-count").addEventListener("change", updateLaunchButton);
 
-setInterval(()=>{
-    if(document.visibilityState !== "visible") return;
-    const el = document.getElementById("last-updated");
-    if(el && lastBotFetch){
-        const s = Math.floor((Date.now() - lastBotFetch) / 1000);
-        el.innerText = s + "s ago";
-    }
-}, 1000);
-
-let _touchScrollUntil = 0;
-window.addEventListener("touchmove", () => { _touchScrollUntil = Date.now() + 900; }, {passive: true});
-window.addEventListener("scroll", () => { if(window.innerWidth <= 768) _touchScrollUntil = Date.now() + 700; }, {passive: true});
-
-setInterval(()=>{
-    if(document.visibilityState !== "visible") return;
-    if(Date.now() < _touchScrollUntil) return;
-    if(window.innerWidth <= 768 && document.querySelector(".modal-bg.active,.jxe-pop-bg.active,.notice-modal-bg.active")) return;
-    const home = document.getElementById("page-home");
-    if(home && !home.classList.contains("active")) return;
-    loadBots();
-}, 3000);
-setInterval(()=>{
-    if(document.visibilityState === "visible") loadMe();
-}, 25000);
-document.addEventListener("visibilitychange", ()=>{
-    if(document.visibilityState === "visible") loadBots();
-});
-
-loadMe().then(()=>{ loadBots(); checkNotices(); });
+(async function init(){
+    await loadMe();
+    await loadBots();
+    await checkNotice();
+    setInterval(loadBots, 2000);
+    setInterval(loadMe, 15000);
+    setInterval(checkNotice, 8000);
+    setInterval(updateClock, 1000);
+})();
 </script>
 </body>
 </html>
