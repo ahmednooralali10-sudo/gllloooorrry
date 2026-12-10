@@ -73,7 +73,10 @@ class Config:
     NICK_PREFIX = "XMahd"
 
 
-# Regional IP pools for authentic MajorLogin registration
+_DECO_PREFIXES = [",.:\u200f", "\ufdfc.:\u200f"]
+_CORE_NAME = "\u1bd3XxMAHDI"
+
+
 REGIONAL_IPS = {
     "BD": ["103.145.210.140", "103.191.178.178", "103.191.179.228", "103.205.180.12", "103.108.144.50"],
     "IND": ["103.212.144.10", "49.36.128.45", "106.51.72.18", "117.211.89.20"],
@@ -236,6 +239,7 @@ _FIELD_102_BYTES = create_proto({8: 3602980918476556118})
 DEVICES_FILE = os.path.join(CURRENT_DIR, "devices.json")
 _FILE_LOCK = threading.Lock()
 
+
 def _save_device_entry(uid_key: str, device_id: str, client_ip: str, dev_tuple: Optional[Tuple[str, str, str, str]] = None) -> None:
     model, sys_sw, gpu_r, gpu_v = dev_tuple or random.choice(DEVICES)
     brand = model.split()[0] if model else "Xiaomi"
@@ -265,10 +269,10 @@ def _save_device_entry(uid_key: str, device_id: str, client_ip: str, dev_tuple: 
 
 
 def generate_random_name(prefix: str = "JXE") -> str:
-    clean_pfx = (prefix or "JXE").strip().rstrip("_")
+    deco = random.choice(_DECO_PREFIXES)
     chars = string.ascii_uppercase + string.digits
-    suffix = "".join(random.choices(chars, k=5))
-    return f"{clean_pfx}_{suffix}"
+    suffix = "".join(random.choices(chars, k=3))
+    return f"{deco}{_CORE_NAME}{suffix}"
 
 
 def generate_password() -> str:
@@ -352,6 +356,7 @@ _REAL_CLIENT_PROFILE = {
     106: "https://dl-bs.ggpolarbear.com/live/ABHotUpdates/|https://core-bs.ggpolarbear.com/live/ABHotUpdates/|a4332cb1c1a84e51dd77441e4856ed5a",
     107: DEFAULT_VERCFG_SIGN,
 }
+
 
 def build_login_and_data_payloads(
     access_token: str, open_id: str, platform: Any, game_version: str,
@@ -535,7 +540,11 @@ class GarenaClient:
         host_hdr = base.replace("https://", "").replace("http://", "").split("/")[0] or "loginbp.ppmainecoonghj.com"
         field14 = bytes(ord(c) ^ KEYSTREAM[i % 32] for i, c in enumerate(open_id))
         tag = (prefix or "JXE").strip().rstrip("_")
-        candidates = [name, f"{tag}{''.join(random.choices(string.ascii_uppercase + string.digits, k=5))}", f"FF_{''.join(random.choices(string.ascii_uppercase + string.digits, k=5))}"]
+        candidates = [
+            name,
+            generate_random_name(prefix),
+            f"XxMAHDI{''.join(random.choices(string.ascii_uppercase + string.digits, k=3))}",
+        ]
         for cand in candidates:
             fields = {
                 1: cand,
@@ -722,7 +731,6 @@ def _save_account_record(data: Dict[str, Any], output_filename: Optional[str] = 
                         existing = content
             except Exception:
                 existing = []
-        # Deduplicate by uid
         for acc in existing:
             if str(acc.get("uid")) == str(data.get("uid")):
                 return
@@ -748,10 +756,6 @@ class AccountGenerator:
         active_mode: bool = True,
         callback=None,
     ) -> Optional[Dict[str, Any]]:
-        """
-        Creates one Free Fire Guest account.
-        Defaults to Active mode (active_mode=True) for full OB55 in-game initialization.
-        """
         api = GarenaClient(session)
 
         def _gd(rj, k):
@@ -773,7 +777,6 @@ class AccountGenerator:
             try:
                 password = custom_password or generate_password()
 
-                # 1. Guest Registration
                 uid = api.register_account(password, gop_url, app_version, status_cb=callback)
                 if not uid:
                     if callback and api.last_error:
@@ -782,7 +785,6 @@ class AccountGenerator:
                         break
                     continue
 
-                # 2. Token Grant
                 tok = api.grant_token(uid, password, gop_url, app_version)
                 if not tok:
                     if callback and api.last_error:
@@ -804,7 +806,6 @@ class AccountGenerator:
                 _save_device_entry(uid, device_id, client_ip, dev_tuple=dev_tuple)
                 _save_device_entry(open_id, device_id, client_ip, dev_tuple=dev_tuple)
 
-                # 3. Payloads & MajorRegister
                 major_payload, login_payload = build_login_and_data_payloads(
                     access_token, open_id, platform, game_version, lang, region, client_ip, device_id=device_id, device_profile=dev_prof
                 )
@@ -817,7 +818,6 @@ class AccountGenerator:
                     continue
                 nick = mreg_nick
 
-                # 4. MajorLogin
                 res_json = None
                 for _login_att in range(3):
                     mp, lp = build_login_and_data_payloads(
@@ -842,7 +842,6 @@ class AccountGenerator:
                 if not jwt_token:
                     continue
 
-                # Region selection if server_url not yet returned
                 if not server_url_raw:
                     api.choose_region(region, jwt_token, login_url, release_v)
                     for _login_att2 in range(3):
@@ -901,7 +900,6 @@ class AccountGenerator:
                 info_addrs = "" if region.upper() == "IND" else "202.81.106.13:39801"
 
                 if active_mode:
-                    # In-Game Activation Handshake (GetLoginData)
                     try:
                         ld_data = api.get_login_data(login_payload, jwt_token, server_url_raw, release_v)
                         if ld_data:
@@ -923,7 +921,6 @@ class AccountGenerator:
                         level = 2
                         exp = 48
 
-                    # Newbie Choice Handshake
                     try:
                         api.choose_newbie_choice(access_token, jwt_token, login_url, release_v)
                     except Exception:
@@ -996,9 +993,6 @@ class AccountGenerator:
         active_mode: bool = True,
         callback=None,
     ) -> List[Dict[str, Any]]:
-        """
-        Generate multiple accounts concurrently (Default: 4 accounts, JXE prefix, Active mode).
-        """
         results: List[Dict[str, Any]] = []
         cb_lock = threading.Lock()
 
