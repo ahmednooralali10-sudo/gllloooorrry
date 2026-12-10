@@ -611,6 +611,19 @@ button.gc-pill-btn.emerald{background:rgba(52,211,153,.11)!important;border-colo
 button.gc-pill-btn.emerald:hover{background:rgba(52,211,153,.2)!important;border-color:rgba(52,211,153,.48)!important}
 button.gc-pill-btn.del-ic{padding:0!important;width:36px!important;color:#fca5a5!important;border-color:rgba(248,113,113,.25)!important;background:rgba(248,113,113,.08)!important}
 button.gc-pill-btn.del-ic:hover{background:rgba(248,113,113,.2)!important;border-color:rgba(248,113,113,.5)!important;color:#fecaca!important}
+
+/* Fresh Squad Reset button (per squad) */
+button.gc-pill-btn.fresh-reset{
+  background:linear-gradient(135deg,rgba(251,191,36,.16),rgba(245,158,11,.08))!important;
+  border-color:rgba(251,191,36,.36)!important;
+  color:#fde68a!important;
+}
+button.gc-pill-btn.fresh-reset:hover:not(:disabled){
+  background:linear-gradient(135deg,rgba(251,191,36,.28),rgba(245,158,11,.16))!important;
+  border-color:rgba(251,191,36,.62)!important;
+  color:#fffbeb!important;
+}
+
 /* Custom Frosted-Glass Web Confirm Popup */
 .jxe-pop-bg{position:fixed;inset:0;z-index:9500;display:none;align-items:center;justify-content:center;padding:18px;background:rgba(6,7,6,.68);-webkit-backdrop-filter:blur(14px);backdrop-filter:blur(14px)}
 .jxe-pop-bg.active{display:flex;animation:popFade .18s ease}
@@ -1637,6 +1650,7 @@ function renderGuildCard(team, accs, logs, statsData){
         ${latestMsg ? `<div class="gc-feed-line"><i></i><span>${esc(latestMsg)}</span></div>` : ""}
         <div class="gc-bar-actions">
             <button type="button" class="gc-pill-btn accent" onclick="restartGuild('${sqKey}')"><i class="fa-solid fa-rotate"></i>Restart</button>
+            <button type="button" class="gc-pill-btn fresh-reset" title="Reset Counter & Start Fresh Squad" onclick="freshResetSquad('${sqKey}')"><i class="fa-solid fa-wand-magic-sparkles"></i>Fresh</button>
             <button type="button" class="gc-pill-btn" onclick="togglePauseGuild('${sqKey}')"><i class="fa-solid ${isPaused ? "fa-play" : "fa-pause"}"></i>${isPaused ? "Resume" : "Pause"}</button>
             <button type="button" class="gc-pill-btn" onclick="showGuildDetails('${sqKey}')"><i class="fa-solid fa-sliders"></i>Details</button>
             <button type="button" class="gc-pill-btn emerald" onclick="showSquadInfo('${sqKey}','${escAttr(clanId)}')"><i class="fa-solid fa-id-card"></i>Squad</button>
@@ -1776,6 +1790,79 @@ async function restartGuild(groupId){
         toast("Restarting Squad #" + gid + "...", "info");
         setTimeout(loadBots, 1200);
     }catch(e){ toast("Restart failed", "error"); }
+}
+
+async function freshResetSquad(groupId){
+    const team = _findSquad(groupId);
+    if(!team) return;
+    const gid = String(team.group_id || team.clan_id || groupId);
+    const clanId = String(team.clan_id || team.guild_id || "");
+    const region = String(team.region || "BD").toUpperCase();
+    const count = Number(team.count || (team.bots_live && team.bots_live.length) || 4);
+
+    const ok = await uiConfirm({
+        eyebrow: "Fresh Squad Reset",
+        title: "Reset Counter & Start Fresh #" + gid,
+        meta: `${count} Bots · ${region}`,
+        metaRight: clanId ? `Clan ${clanId}` : `Squad #${gid}`,
+        message: "This resets the squad counter and enters the game as a brand-new squad (restarting counter, baseline & fresh session).",
+        confirmText: "Reset & Start Fresh",
+        icon: "fa-wand-magic-sparkles"
+    });
+    if(!ok) return;
+
+    toast("Resetting counter & starting fresh Squad #" + gid + "...", "info");
+
+    try{
+        if(clanId){
+            try{
+                await fetch("/api/clan/reset_baseline", {
+                    method:"POST",
+                    headers:{"Content-Type":"application/json"},
+                    body: JSON.stringify({clan_id: clanId, region})
+                });
+            }catch(_){}
+        }
+
+        const r = await fetch("/api/team/action", {
+            method:"POST",
+            headers:{"Content-Type":"application/json"},
+            body: JSON.stringify({
+                group_id: gid,
+                clan_id: clanId,
+                region,
+                count,
+                action: "fresh_reset",
+                reset_counter: true,
+                new_squad: true
+            })
+        });
+
+        let handled = false;
+        try{
+            const d = await r.json();
+            if(d && d.ok){
+                handled = true;
+            }
+        }catch(_){}
+
+        if(!handled){
+            await fetch("/api/team/action", {
+                method:"POST",
+                headers:{"Content-Type":"application/json"},
+                body: JSON.stringify({group_id: gid, action: "restart", reset_counter: true})
+            });
+        }
+
+        if(window._prevSquadGlory){
+            delete window._prevSquadGlory[gid];
+        }
+
+        toast("Squad #" + gid + " reset & entering fresh game!", "success");
+        setTimeout(loadBots, 900);
+    }catch(e){
+        toast("Fresh reset failed", "error");
+    }
 }
 
 async function togglePauseGuild(groupId){
