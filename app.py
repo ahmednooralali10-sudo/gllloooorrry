@@ -164,14 +164,14 @@ _global_match_lock = asyncio.Lock()
 
 # ==================== TERMINAL OUTPUT & LOGGING ====================
 class Colors:
-    GREEN = "[92m"
-    YELLOW = "[93m"
-    RED = "[91m"
-    BLUE = "[94m"
-    MAGENTA = "[95m"
-    CYAN = "[96m"
-    WHITE = "[97m"
-    RESET = "[0m"
+    GREEN = "\033[92m"
+    YELLOW = "\033[93m"
+    RED = "\033[91m"
+    BLUE = "\033[94m"
+    MAGENTA = "\033[95m"
+    CYAN = "\033[96m"
+    WHITE = "\033[97m"
+    RESET = "\033[0m"
 
 
 def print_colored(text: str, color: str = Colors.WHITE):
@@ -1137,7 +1137,7 @@ def JXE_create_team(key: bytes, iv: bytes, game_version="1.132.21", region="BD")
                 4: "vYY]", 6: 12,
                 7: bytes.fromhex(_BRR_14_7),
                 8: str(game_version or "1.132.21"), 9: 6, 10: 1,
-                11: b"" + _BRR_14_11.encode(),
+                11: b"\x03" + _BRR_14_11.encode(),
             },
             19: 329, 21: bytes.fromhex("374f521955"),
             24: [{1: 3, 2: 394}, {1: 4, 2: 391}, {1: 5, 2: 192},
@@ -1157,7 +1157,7 @@ def JXE_join_match(account_id: int, group_id: str, key: bytes, iv: bytes, region
             4: bytes.fromhex("0107090a0b120f19202729"), 8: 1,
             9: {
                 1: _BRR_14_1,
-                2: 235, 3: {14: 80, 11: 86}, 4: "{Y\R", 6: 13, 7: {2: 4},
+                2: 235, 3: {14: 80, 11: 86}, 4: r"{Y\R", 6: 13, 7: {2: 4},
                 8: str(game_version), 9: 2, 10: 1, 11: "0362625351"
             },
             10: str(group_id), 11: {1: "IDC3", 2: 107, 3: reg},
@@ -1479,7 +1479,7 @@ async def play_game(server_ip_port: str, thunder: str, sharma: str, udp_key: str
         async def keepalive_loop():
             while not stop_event.is_set():
                 try:
-                    ping_pkt = await sv_frame(0x6D, [1, 2], 0, 1, 0, 0, b"", udp_key_bytes)
+                    ping_pkt = await sv_frame(0x6D, [1, 2], 0, 1, 0, 0, b"\x01", udp_key_bytes)
                     await loop.sock_sendto(sock, ping_pkt, (rip, port))
                 except Exception:
                     pass
@@ -1489,7 +1489,7 @@ async def play_game(server_ip_port: str, thunder: str, sharma: str, udp_key: str
             while not stop_event.is_set():
                 try:
                     await asyncio.sleep(random.uniform(2.0, 4.0))
-                    fire_pkt = await sv_frame(0x68, [1, 2], 0, 104, 0, 0, b" ", udp_key_bytes)
+                    fire_pkt = await sv_frame(0x68, [1, 2], 0, 104, 0, 0, b"\x01\x00", udp_key_bytes)
                     await loop.sock_sendto(sock, fire_pkt, (rip, port))
                 except Exception:
                     pass
